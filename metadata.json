@@ -1,0 +1,6 @@
+{
+  "name": "ShopCity",
+  "description": "Futuristic smart shopping mall exploration platform featuring interactive floor maps, AI shopping & fashion assistants, live crowdanalytics, AR indoor navigation, parking tracker, and active mall discounts.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

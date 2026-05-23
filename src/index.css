@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Custom glow animations and keyframes */
+@keyframes neon-pulse {
+  0%, 100% {
+    text-shadow: 0 0 4px var(--color-cyan-500), 0 0 10px var(--color-cyan-500);
+    box-shadow: 0 0 4px var(--color-cyan-500), inset 0 0 4px var(--color-cyan-500);
+  }
+  50% {
+    text-shadow: 0 0 8px var(--color-cyan-400), 0 0 20px var(--color-cyan-400);
+    box-shadow: 0 0 12px var(--color-cyan-400), inset 0 0 8px var(--color-cyan-400);
+  }
+}
+
+@keyframes neon-pulse-amber {
+  0%, 100% {
+    box-shadow: 0 0 4px var(--color-amber-500), inset 0 0 4px var(--color-amber-500);
+  }
+  50% {
+    box-shadow: 0 0 12px var(--color-amber-400), inset 0 0 8px var(--color-amber-400);
+  }
+}
+
+@keyframes neon-pulse-rose {
+  0%, 100% {
+    box-shadow: 0 0 4px var(--color-rose-500), inset 0 0 4px var(--color-rose-500);
+  }
+  50% {
+    box-shadow: 0 0 12px var(--color-rose-400), inset 0 0 8px var(--color-rose-400);
+  }
+}
+
+@keyframes dash-scroll {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+.animate-neon-glow {
+  animation: neon-pulse 2s infinite alternate;
+}
+
+.animate-neon-amber {
+  animation: neon-pulse-amber 2s infinite alternate;
+}
+
+.animate-neon-rose {
+  animation: neon-pulse-rose 2s infinite alternate;
+}
+
+.animate-dash-scroll {
+  animation: dash-scroll 0.8s linear infinite;
+}
+
+body {
+  background-color: #000000;
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+}
+
+.glassmorphism {
+  background: rgba(9, 9, 11, 0.85); /* zinc-950 backdrop */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #27272a; /* zinc-800 */
+}
+
+.glassmorphism-glow {
+  background: rgba(9, 9, 11, 0.9);
+  backdrop-filter: blur(12px);
+  border: 1px solid #3f3f46; /* zinc-700 */
+  box-shadow: 0 0 15px rgba(34, 211, 238, 0.15);
+}
+
+/* Custom bold typographical elements */
+.bold-title-huge {
+  font-family: var(--font-sans);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+.bold-subtitle-mono {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #71717a; /* zinc-500 */
+  font-weight: 600;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a; /* zinc-800 */
+  border-radius: 0px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46; /* zinc-700 */
+}
